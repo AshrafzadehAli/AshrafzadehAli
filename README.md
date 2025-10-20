@@ -13,5 +13,5 @@ Fluent in **English** and **Kurdish**, with strong teamwork and collaboration sk
 
 🧠 Connected with active research teams in **simulation** and **machine learning** applications in physics.  
 
-📫 **Contact:** [Ashrafzadeh.ali@gmail.com]  
+📫 **Contact:** [Ashrafzadeh.ali@outlook.com]  
 🌍 **GitHub:** [https://github.com/AshrafzadehAli](https://github.com/AshrafzadehAli)
