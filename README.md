@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hi, I'm Ali Ashrafzadeh  
 
-<!--
-**AshrafzadehAli/AshrafzadehAli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💫 **Physicist & Multidisciplinary Developer**  
+Skilled in **C, C+, C++, C#, Visual Basic, MATLAB, Mathematica, Python**, and some **Fortran**.  
+Fluent in **English** and **Kurdish**, with strong teamwork and collaboration skills.  
 
-Here are some ideas to get you started:
+🔬 **Research Interests:**  
+- Cosmology & Astrophysics  
+- Nuclear and Solid-State Physics  
+- Nanomaterial Synthesis & Quantum Dots  
+- Machine Learning & Big Data Analysis  
+- Simulation and Computational Physics  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 Connected with active research teams in **simulation** and **machine learning** applications in physics.  
+
+📫 **Contact:** [Ashrafzadeh.ali@gmail.com]  
+🌍 **GitHub:** [https://github.com/AshrafzadehAli](https://github.com/AshrafzadehAli)
